@@ -92,6 +92,7 @@ A curated, vendor-neutral directory of **privacy-first AI APIs, confidential com
 ```
 - **[@veniceai/mcp-server](https://github.com/veniceai/venice-mcp-server)** — Official MCP server exposing chat, Flux images, video, audio, and web search to Claude Desktop, Cursor, Windsurf, and Cline (`npx -y @veniceai/mcp-server`).
 - **[Model Context Protocol Official Servers](https://github.com/modelcontextprotocol/servers)** — Reference filesystem, Git, Postgres, and memory MCP servers running locally.
+- **[MartLLM MCP](https://martllm.com/docs/mcp)** — Hosted MCP server with `list_models`, `get_model` and `quote` over a keyless endpoint (`https://api.martllm.com/mcp/public`); request content is not saved for new keys, though picture and video jobs keep the prompt 90 days.
 
 ## 5. Privacy Evaluation Checklist Before Sending Client Code to Any LLM API
 
